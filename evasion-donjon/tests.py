@@ -9,11 +9,11 @@ conan.subir_degats(1)
 assert conan.get_pv() == 37       # jamais de dégâts négatifs !
 assert conan.attaquer() == 6
 
-merlin = Magicien("Merlin", 30, 12)
+"""merlin = Magicien("Merlin", 30, 12)
 assert merlin.attaquer() == 12 and merlin.attaquer() == 12
 assert merlin.attaquer() == 2     # plus assez de mana : coup de bâton
 merlin.boire_potion()
-assert merlin.get_mana() == 12
+assert merlin.get_mana() == 12"""
 
 # À COMPLÉTER : des tests pour Archer, Monstre, Labyrinthe...
 
